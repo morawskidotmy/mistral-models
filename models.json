@@ -1,0 +1,549 @@
+{
+  "source": "https://docs.mistral.ai/models",
+  "updated_at": "2026-12-01T13:38:15+00:00",
+  "models": [
+    {
+      "name": "Codestral",
+      "version": "\u000025.08",
+      "api_ids": [
+        "codestral-2508",
+        "codestral-latest"
+      ],
+      "deprecation": "Nov 30, 2026",
+      "retirement": "Dec 31, 2026",
+      "alternative": "-"
+    },
+    {
+      "name": "Mistral Large 3",
+      "version": "\u000025.12",
+      "api_ids": [
+        "mistral-large-2512"
+      ],
+      "deprecation": "Oct 31, 2026",
+      "retirement": "Apr 30, 2027",
+      "alternative": "Mistral Large 4"
+    },
+    {
+      "name": "Voxtral Mini Transcribe 2",
+      "version": "\u000026.02",
+      "api_ids": [
+        "voxtral-mini-2602",
+        "voxtral-mini-latest"
+      ],
+      "deprecation": "Oct 31, 2026",
+      "retirement": "Apr 30, 2027",
+      "alternative": "Voxtral Mini Transcribe 3"
+    },
+    {
+      "name": "Voxtral Mini Transcribe Realtime",
+      "version": "\u000026.02",
+      "api_ids": [
+        "voxtral-mini-transcribe-realtime-2602",
+        "voxtral-mini-realtime-latest"
+      ],
+      "deprecation": "Oct 31, 2026",
+      "retirement": "Apr 30, 2027",
+      "alternative": "Voxtral Mini Transcribe Realtime 3"
+    },
+    {
+      "name": "Voxtral TTS",
+      "version": "\u000026.03",
+      "api_ids": [
+        "voxtral-mini-tts-2603"
+      ],
+      "deprecation": "Oct 31, 2026",
+      "retirement": "Apr 30, 2027",
+      "alternative": "Voxtral Mini TTS 3"
+    },
+    {
+      "name": "Mistral Medium 3.5",
+      "version": "\u000026.04",
+      "api_ids": [
+        "mistral-medium-3-5",
+        "mistral-medium-latest"
+      ],
+      "deprecation": "Oct 31, 2026",
+      "retirement": "Apr 30, 2027",
+      "alternative": "Mistral Large 4"
+    },
+    {
+      "name": "OCR 4.0",
+      "version": "\u00004.0",
+      "api_ids": [
+        "mistral-ocr-4-0"
+      ],
+      "deprecation": "Sep 29, 2026",
+      "retirement": "Sep 30, 2026",
+      "alternative": "OCR 4.1"
+    },
+    {
+      "name": "Leanstral 1.5",
+      "version": "\u00001.5",
+      "api_ids": [
+        "labs-leanstral-1-5"
+      ],
+      "deprecation": "Sep 29, 2026",
+      "retirement": "Sep 30, 2026",
+      "alternative": "-"
+    },
+    {
+      "name": "GLM 5.2",
+      "version": "\u00005.2",
+      "api_ids": [
+        "zai-glm-5-2",
+        "glm-5-2"
+      ],
+      "deprecation": "Sep 29, 2026",
+      "retirement": "Oct 31, 2026",
+      "alternative": "GLM 5.3"
+    },
+    {
+      "name": "Mistral NeMo",
+      "version": "\u000024.07",
+      "api_ids": [
+        "open-mistral-nemo-2407",
+        "open-mistral-nemo"
+      ],
+      "deprecation": "May 22, 2026",
+      "retirement": "Jul 31, 2026",
+      "alternative": "Ministral 3 (8B)"
+    },
+    {
+      "name": "Mistral Medium 3",
+      "version": "\u000025.05",
+      "api_ids": [
+        "mistral-medium-2505"
+      ],
+      "deprecation": "May 22, 2026",
+      "retirement": "Aug 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Mistral Medium 3.1",
+      "version": "\u000025.08",
+      "api_ids": [
+        "mistral-medium-2508"
+      ],
+      "deprecation": "May 22, 2026",
+      "retirement": "Aug 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Magistral Medium 1.2",
+      "version": "\u000025.09",
+      "api_ids": [
+        "magistral-medium-2509",
+        "magistral-medium-latest"
+      ],
+      "deprecation": "May 22, 2026",
+      "retirement": "Jul 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Devstral 2",
+      "version": "\u000025.12",
+      "api_ids": [
+        "devstral-2512",
+        "devstral-latest",
+        "devstral-medium-latest"
+      ],
+      "deprecation": "May 22, 2026",
+      "retirement": "Jul 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Leanstral",
+      "version": "\u000026.03",
+      "api_ids": [
+        "labs-leanstral-2603"
+      ],
+      "deprecation": "May 22, 2026",
+      "retirement": "Jun 30, 2026",
+      "alternative": "Leanstral 1.5"
+    },
+    {
+      "name": "Mistral Small 3.2",
+      "version": "\u000025.06",
+      "api_ids": [
+        "mistral-small-2506"
+      ],
+      "deprecation": "Apr 30, 2026",
+      "retirement": "Jul 31, 2026",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Magistral Small 1.2",
+      "version": "\u000025.09",
+      "api_ids": [
+        "magistral-small-2509",
+        "magistral-small-latest"
+      ],
+      "deprecation": "Apr 30, 2026",
+      "retirement": "Jul 31, 2026",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Moderation",
+      "version": "\u000024.11",
+      "api_ids": [
+        "mistral-moderation-2411"
+      ],
+      "deprecation": "Mar 31, 2026",
+      "retirement": "Jun 30, 2026",
+      "alternative": "Mistral Moderation 2"
+    },
+    {
+      "name": "Mistral Small Creative",
+      "version": "\u000025.12",
+      "api_ids": [
+        "labs-mistral-small-creative"
+      ],
+      "deprecation": "Mar 31, 2026",
+      "retirement": "Apr 30, 2026",
+      "alternative": "Ministral 3 (8B)"
+    },
+    {
+      "name": "Pixtral Large",
+      "version": "\u000024.11",
+      "api_ids": [
+        "pixtral-large-2411",
+        "pixtral-large-latest"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Mistral Large 2.1",
+      "version": "\u000024.11",
+      "api_ids": [
+        "mistral-large-2411"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "OCR 2",
+      "version": "\u000025.05",
+      "api_ids": [
+        "mistral-ocr-2505"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "OCR 4.1"
+    },
+    {
+      "name": "Devstral Medium 1.0",
+      "version": "\u000025.07",
+      "api_ids": [
+        "devstral-medium-2507"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Devstral Small 1.1",
+      "version": "\u000025.07",
+      "api_ids": [
+        "devstral-small-2507"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Voxtral Mini",
+      "version": "\u000025.07",
+      "api_ids": [
+        "-"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "Voxtral Mini Transcribe 2"
+    },
+    {
+      "name": "Voxtral Mini Transcribe",
+      "version": "\u000025.07",
+      "api_ids": [
+        "voxtral-mini-2507"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "May 31, 2026",
+      "alternative": "Voxtral Mini Transcribe 2"
+    },
+    {
+      "name": "Devstral Small 2",
+      "version": "\u000025.12",
+      "api_ids": [
+        "labs-devstral-small-2512",
+        "devstral-small-latest"
+      ],
+      "deprecation": "Feb 27, 2026",
+      "retirement": "Mar 31, 2026",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Pixtral 12B",
+      "version": "\u000024.09",
+      "api_ids": [
+        "pixtral-12b-2409"
+      ],
+      "deprecation": "Dec 2, 2025",
+      "retirement": "Dec 31, 2025",
+      "alternative": "Ministral 3 (14B)"
+    },
+    {
+      "name": "Ministral 3B",
+      "version": "\u000024.1",
+      "api_ids": [
+        "ministral-3b-2410"
+      ],
+      "deprecation": "Dec 2, 2025",
+      "retirement": "Dec 31, 2025",
+      "alternative": "Ministral 3 (3B)"
+    },
+    {
+      "name": "Ministral 8B",
+      "version": "\u000024.1",
+      "api_ids": [
+        "ministral-8b-2410"
+      ],
+      "deprecation": "Dec 2, 2025",
+      "retirement": "Dec 31, 2025",
+      "alternative": "Ministral 3 (8B)"
+    },
+    {
+      "name": "OCR",
+      "version": "\u000025.03",
+      "api_ids": [
+        "mistral-ocr-2503"
+      ],
+      "deprecation": "Dec 2, 2025",
+      "retirement": "Dec 31, 2025",
+      "alternative": "OCR 4.1"
+    },
+    {
+      "name": "Mistral Small 2.0",
+      "version": "\u000024.09",
+      "api_ids": [
+        "mistral-small-2409"
+      ],
+      "deprecation": "Nov 6, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Small 3.0",
+      "version": "\u000025.01",
+      "api_ids": [
+        "mistral-small-2501"
+      ],
+      "deprecation": "Nov 6, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Small 3.1",
+      "version": "\u000025.03",
+      "api_ids": [
+        "mistral-small-2503"
+      ],
+      "deprecation": "Nov 6, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Devstral Small 1.0",
+      "version": "\u000025.05",
+      "api_ids": [
+        "devstral-small-2505"
+      ],
+      "deprecation": "Oct 31, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Magistral Medium 1.0",
+      "version": "\u000025.06",
+      "api_ids": [
+        "magistral-medium-2506"
+      ],
+      "deprecation": "Oct 31, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Magistral Small 1.0",
+      "version": "\u000025.06",
+      "api_ids": [
+        "magistral-small-2506"
+      ],
+      "deprecation": "Oct 31, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Magistral Medium 1.1",
+      "version": "\u000025.07",
+      "api_ids": [
+        "magistral-medium-2507"
+      ],
+      "deprecation": "Oct 31, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Magistral Small 1.1",
+      "version": "\u000025.07",
+      "api_ids": [
+        "magistral-small-2507"
+      ],
+      "deprecation": "Oct 31, 2025",
+      "retirement": "Nov 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Saba",
+      "version": "\u000025.02",
+      "api_ids": [
+        "mistral-saba-2502",
+        "mistral-saba-latest"
+      ],
+      "deprecation": "Jun 10, 2025",
+      "retirement": "Sep 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Codestral Mamba 7B",
+      "version": "\u00000.1",
+      "api_ids": [
+        "open-codestral-mamba"
+      ],
+      "deprecation": "Jun 6, 2025",
+      "retirement": "Jun 6, 2025",
+      "alternative": "Codestral 24.05"
+    },
+    {
+      "name": "Codestral 24.05",
+      "version": "\u000024.05",
+      "api_ids": [
+        "codestral-2405"
+      ],
+      "deprecation": "Dec 2, 2024",
+      "retirement": "Jun 16, 2025",
+      "alternative": "Codestral"
+    },
+    {
+      "name": "Mistral 7B 0.1",
+      "version": "\u00000.1",
+      "api_ids": [
+        "-"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Mar 30, 2025",
+      "alternative": "Ministral 3 (8B)"
+    },
+    {
+      "name": "Mixtral 8x7B",
+      "version": "\u00000.1",
+      "api_ids": [
+        "open-mixtral-8x7b"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Mar 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Medium 1.0",
+      "version": "\u000023.12",
+      "api_ids": [
+        "mistral-medium-2312"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Jun 16, 2025",
+      "alternative": "Mistral Medium 3.5"
+    },
+    {
+      "name": "Mistral 7B 0.2",
+      "version": "\u00000.2",
+      "api_ids": [
+        "-"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Mar 30, 2025",
+      "alternative": "Ministral 3 (8B)"
+    },
+    {
+      "name": "Mistral Small 1.0",
+      "version": "\u000024.02",
+      "api_ids": [
+        "mistral-small-2402"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Jun 16, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Large 1.0",
+      "version": "\u000024.02",
+      "api_ids": [
+        "mistral-large-2402"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Jun 16, 2025",
+      "alternative": "Mistral Large 3"
+    },
+    {
+      "name": "Mixtral 8x22B",
+      "version": "\u00000.1-0.3",
+      "api_ids": [
+        "open-mixtral-8x22b"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Mar 30, 2025",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral 7B 0.3",
+      "version": "\u00000.3",
+      "api_ids": [
+        "open-mistral-7b"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Mar 30, 2025",
+      "alternative": "Ministral 3 (8B)"
+    },
+    {
+      "name": "Mistral Large 2.0",
+      "version": "\u000024.07",
+      "api_ids": [
+        "mistral-large-2407"
+      ],
+      "deprecation": "Nov 30, 2024",
+      "retirement": "Mar 30, 2025",
+      "alternative": "Mistral Large 3"
+    },
+    {
+      "name": "Mathstral 7B",
+      "version": "\u00000.1",
+      "api_ids": [
+        "-"
+      ],
+      "deprecation": "-",
+      "retirement": "-",
+      "alternative": "Mistral Small 4"
+    },
+    {
+      "name": "Mistral Next",
+      "version": "-",
+      "api_ids": [
+        "-"
+      ],
+      "deprecation": "-",
+      "retirement": "-",
+      "alternative": "Mistral Large 3"
+    }
+  ]
+}
