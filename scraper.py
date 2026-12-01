@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Scrape https://docs.mistral.ai/models into models.json.
 
-Stdlib only (no pip installs) so CI stays dependency-free. Parses the
-lifecycle table — the one table on the page that lists every model with
-its version, API ids, and deprecation/retirement dates — into a stable,
-sorted JSON document.
+Merges two sources from the models page:
+- the sidebar nav ({label, href} pairs), which lists every model page, and
+- the lifecycle table, which carries version + API ids + lifecycle dates.
+
+A model that only appears in the nav still gets an entry: its slug doubles
+as the API id on Mistral's API.
 """
 
 import json
+import re
 import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -15,11 +18,11 @@ from pathlib import Path
 
 PAGE = "https://docs.mistral.ai/models"
 OUT = Path(__file__).parent / "models.json"
-SEP = "\x00"  # segment boundary between <code> spans inside one cell
+SEP = "\x00"  # segment boundary between <code> spans inside one table cell
 
 
 class TableParser(HTMLParser):
-    """Collects table rows as lists of cells; <code> spans get boundaries."""
+    """Collects the lifecycle table's rows: name, version, api ids, dates."""
 
     def __init__(self) -> None:
         super().__init__()
@@ -36,16 +39,9 @@ class TableParser(HTMLParser):
         elif tag in ("td", "th") and self._row is not None:
             self._cell = []
         elif tag == "span" and self._cell is not None:
-            # Each API id sits in its own data-code-inline span; use those
-            # boundaries to split the ids apart.
+            # Each API id sits in its own data-code-inline span.
             if ("data-code-inline", "true") in attrs:
                 self._cell.append(SEP)
-        elif tag == "code" and self._cell is not None:
-            self._cell.append(SEP)  # boundary between code spans
-
-    def handle_endtag(self, tag: str) -> None:
-        if tag == "code" and self._cell is not None:
-            self._cell.append(SEP)  # boundary between code spans
 
     def handle_endtag(self, tag: str) -> None:
         if tag in ("td", "th") and self._cell is not None and self._row is not None:
@@ -64,88 +60,82 @@ class TableParser(HTMLParser):
             self._cell.append(data)
 
 
-def clean(text: str) -> list[str]:
-    """Split a cell's text on SEP boundaries into clean, non-empty segments."""
-    return [" ".join(seg.split()) for seg in text.split(SEP) if seg.strip()]
+def fetch(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": "mistral-models-scraper/1.0"})
+    return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
 
 
-SEP = "\x00"  # segment boundary between <code> spans inside one cell
-
-
-def clean(text: str) -> list[str]:
-    """Split a cell's text on SEP boundaries into clean segments."""
-    return [" ".join(seg.split()) for seg in text.split(SEP) if seg.strip()]
-
-
-SEP = "\x00"  # segment boundary between data-code-inline spans inside one cell
-
-
-def clean(text: str) -> list[str]:
-    """Split a cell's text on SEP boundaries into clean segments."""
-    return [" ".join(seg.split()) for seg in text.split(SEP) if seg.strip()]
-
-
-def parse_table(rows: list[list[str]]) -> list[dict]:
-    models = []
-    for row in rows:
-        if len(row) < 3:
-            continue
-        name = " ".join(row[0].split())
-        api_ids = clean(row[2])
-        if not name or not api_ids or name.lower() == "model":
-            continue
-        models.append(
-            {
-                "name": name,
-                "version": " ".join(row[1].split()),
-                "api_ids": api_ids,
-                "deprecation": " ".join(row[3].split()) if len(row) > 3 else "",
-                "retirement": " ".join(row[4].split()) if len(row) > 4 else "",
-                "alternative": " ".join(row[5].split()) if len(row) > 5 else "",
-            }
-        )
+def nav_models(html: str) -> dict[str, str]:
+    """{slug: display name} for every model page linked on the site."""
+    models: dict[str, str] = {}
+    for label, href in re.findall(r'\\"label\\":\\"([^"]+)\\",\\"href\\":\\"(/models/[^"]+)\\"', html):
+        slug = href.removeprefix("/models/").strip("/")
+        if slug:
+            models[slug] = label.replace("\\/", "/")
+    # Plain hrefs too (models linked outside the nav JSON).
+    for href in re.findall(r'href="(/models/[^"#?]+)"', html):
+        slug = href.removeprefix("/models/").strip("/")
+        if slug and slug not in models:
+            models[slug] = slug
     return models
-    models = []
-    for row in rows:
-        if len(row) < 3:
+
+
+def table_rows(html: str) -> dict[str, dict]:
+    """{name: {version, api_ids, dates}} from the lifecycle table."""
+    parser = TableParser()
+    parser.feed(html)
+    info: dict[str, dict] = {}
+    for table in parser.tables:
+        if len(table) < 2:
             continue
-        name = " ".join(row[0].split())
-        api_ids = clean(row[2])
-        if not name or not api_ids or name.lower() == "model":
-            continue
-        models.append(
-            {
-                "name": name,
-                "version": " ".join(row[1].split()),
-                "api_ids": api_ids,
-                "deprecation": " ".join(row[3].split()) if len(row) > 3 else "",
-                "retirement": " ".join(row[4].split()) if len(row) > 4 else "",
-                "alternative": " ".join(row[5].split()) if len(row) > 5 else "",
+        for row in table:
+            if len(row) < 3 or row[0].strip().lower() == "model":
+                continue
+            cells = [" ".join(c.split()) for c in row]
+            info[cells[0]] = {
+                "version": cells[1] if len(cells) > 1 else "",
+                "api_ids": clean_ids(cells[2]) if len(cells) > 2 else [],
+                "deprecation": cells[3] if len(cells) > 3 else "",
+                "retirement": cells[4] if len(cells) > 4 else "",
             }
-        )
-    return models
+    return info
+
+
+def clean_ids(cell: str) -> list[str]:
+    """API ids from a cell: split on span boundaries, drop empties."""
+    return [
+        s
+        for seg in cell.split(SEP)
+        if (s := " ".join(seg.split())) and s != "-"
+    ]
 
 
 def main() -> None:
-    req = urllib.request.Request(PAGE, headers={"User-Agent": "mistral-models-scraper/1.0"})
-    html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
-    parser = TableParser()
-    parser.feed(html)
+    html = fetch(PAGE)
+    nav = nav_models(html)
+    table = table_rows(html)
 
-    tables = [t for t in parser.tables if len(t) > 1]
-    if not tables:
-        raise SystemExit("no model table found on the page")
-    # The lifecycle table is the widest one on the page.
-    rows = max(tables, key=len)
+    models = []
+    for slug, name in sorted(nav.items()):
+        info = table.get(name, {})
+        models.append(
+            {
+                "slug": slug,
+                "name": name,
+                "api_ids": info.get("api_ids") or [slug],
+                "deprecation": info.get("deprecation", ""),
+                "retirement": info.get("retirement", ""),
+            }
+        )
 
     doc = {
         "source": PAGE,
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "models": parse_table(rows),
+        "models": models,
     }
     out = Path(__file__).parent / "models.json"
     out.write_text(json.dumps(doc, indent=2) + "\n")
-    print(f"wrote {len(doc['models'])} models to {out}")
+    print(f"wrote {len(models)} models to {out}")
 
 
 if __name__ == "__main__":
