@@ -1,6 +1,6 @@
 {
   "source": "https://docs.mistral.ai/models",
-  "updated_at": "2026-12-06T15:38:47+00:00",
+  "updated_at": "2026-12-08T18:21:44+00:00",
   "models": [
     {
       "slug": "codestral-24-05",
@@ -10,6 +10,15 @@
       ],
       "deprecation": "Dec 2, 2024",
       "retirement": "Jun 16, 2025"
+    },
+    {
+      "slug": "codestral-25-01",
+      "name": "Codestral 25.01",
+      "api_ids": [
+        "codestral-2501"
+      ],
+      "deprecation": "Nov 6, 2025",
+      "retirement": "Nov 30, 2025"
     },
     {
       "slug": "codestral-25-08",
@@ -286,6 +295,15 @@
       ],
       "deprecation": "Nov 30, 2024",
       "retirement": "Mar 30, 2025"
+    },
+    {
+      "slug": "mistral-crash-dynamics-0-1",
+      "name": "Crashstral",
+      "api_ids": [
+        "mistral-crash-dynamics-0-1"
+      ],
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-embed-23-12",
