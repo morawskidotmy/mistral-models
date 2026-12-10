@@ -1,34 +1,33 @@
 {
   "source": "https://docs.mistral.ai/models",
-  "updated_at": "2026-12-09T20:55:26+00:00",
+  "updated_at": "2026-12-10T22:39:30+00:00",
   "models": [
     {
       "slug": "codestral-24-05",
-      "name": "Codestral 24.05",
+      "name": "codestral-24-05",
       "api_ids": [
-        "codestral-2405"
+        "codestral-24-05"
       ],
-      "deprecation": "Dec 2, 2024",
-      "retirement": "Jun 16, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "codestral-25-01",
-      "name": "Codestral 25.01",
+      "name": "codestral-25-01",
       "api_ids": [
-        "codestral-2501"
+        "codestral-25-01"
       ],
-      "deprecation": "Nov 6, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "codestral-25-08",
-      "name": "Codestral",
+      "name": "codestral-25-08",
       "api_ids": [
-        "codestral-2508",
-        "codestral-latest"
+        "codestral-25-08"
       ],
-      "deprecation": "Nov 30, 2026",
-      "retirement": "Dec 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "codestral-embed-25-05",
@@ -41,16 +40,16 @@
     },
     {
       "slug": "codestral-mamba-7b-0-1",
-      "name": "Codestral Mamba 7B",
+      "name": "codestral-mamba-7b-0-1",
       "api_ids": [
-        "open-codestral-mamba"
+        "codestral-mamba-7b-0-1"
       ],
-      "deprecation": "Jun 6, 2025",
-      "retirement": "Jun 6, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "deepseek-v4-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
+      "name": "deepseek-v4-flash-1017",
       "api_ids": [
         "deepseek-v4-flash-1017"
       ],
@@ -59,69 +58,66 @@
     },
     {
       "slug": "devstral-2-25-12",
-      "name": "Devstral 2",
+      "name": "devstral-2-25-12",
       "api_ids": [
-        "devstral-2512",
-        "devstral-latest",
-        "devstral-medium-latest"
+        "devstral-2-25-12"
       ],
-      "deprecation": "May 22, 2026",
-      "retirement": "Jul 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "devstral-medium-1-0-25-07",
-      "name": "Devstral Medium 1.0",
+      "name": "devstral-medium-1-0-25-07",
       "api_ids": [
-        "devstral-medium-2507"
+        "devstral-medium-1-0-25-07"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "devstral-small-1-0-25-05",
-      "name": "Devstral Small 1.0",
+      "name": "devstral-small-1-0-25-05",
       "api_ids": [
-        "devstral-small-2505"
+        "devstral-small-1-0-25-05"
       ],
-      "deprecation": "Oct 31, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "devstral-small-1-1-25-07",
-      "name": "Devstral Small 1.1",
+      "name": "devstral-small-1-1-25-07",
       "api_ids": [
-        "devstral-small-2507"
+        "devstral-small-1-1-25-07"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "devstral-small-2-25-12",
-      "name": "Devstral Small 2",
+      "name": "devstral-small-2-25-12",
       "api_ids": [
-        "labs-devstral-small-2512",
-        "devstral-small-latest"
+        "devstral-small-2-25-12"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "Mar 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "leanstral-1-5",
-      "name": "Leanstral 1.5",
+      "name": "leanstral-1-5",
       "api_ids": [
-        "labs-leanstral-1-5"
+        "leanstral-1-5"
       ],
-      "deprecation": "Sep 29, 2026",
-      "retirement": "Sep 30, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "leanstral-26-03",
-      "name": "Leanstral",
+      "name": "leanstral-26-03",
       "api_ids": [
-        "labs-leanstral-2603"
+        "leanstral-26-03"
       ],
-      "deprecation": "May 22, 2026",
-      "retirement": "Jun 30, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "magistral-medium",
@@ -134,31 +130,30 @@
     },
     {
       "slug": "magistral-medium-1-0-25-06",
-      "name": "Magistral Medium 1.0",
+      "name": "magistral-medium-1-0-25-06",
       "api_ids": [
-        "magistral-medium-2506"
+        "magistral-medium-1-0-25-06"
       ],
-      "deprecation": "Oct 31, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "magistral-medium-1-1-25-07",
-      "name": "Magistral Medium 1.1",
+      "name": "magistral-medium-1-1-25-07",
       "api_ids": [
-        "magistral-medium-2507"
+        "magistral-medium-1-1-25-07"
       ],
-      "deprecation": "Oct 31, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "magistral-medium-1-2-25-09",
-      "name": "Magistral Medium 1.2",
+      "name": "magistral-medium-1-2-25-09",
       "api_ids": [
-        "magistral-medium-2509",
-        "magistral-medium-latest"
+        "magistral-medium-1-2-25-09"
       ],
-      "deprecation": "May 22, 2026",
-      "retirement": "Jul 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "magistral-small",
@@ -171,40 +166,39 @@
     },
     {
       "slug": "magistral-small-1-0-25-06",
-      "name": "Magistral Small 1.0",
+      "name": "magistral-small-1-0-25-06",
       "api_ids": [
-        "magistral-small-2506"
+        "magistral-small-1-0-25-06"
       ],
-      "deprecation": "Oct 31, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "magistral-small-1-1-25-07",
-      "name": "Magistral Small 1.1",
+      "name": "magistral-small-1-1-25-07",
       "api_ids": [
-        "magistral-small-2507"
+        "magistral-small-1-1-25-07"
       ],
-      "deprecation": "Oct 31, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "magistral-small-1-2-25-09",
-      "name": "Magistral Small 1.2",
+      "name": "magistral-small-1-2-25-09",
       "api_ids": [
-        "magistral-small-2509",
-        "magistral-small-latest"
+        "magistral-small-1-2-25-09"
       ],
-      "deprecation": "Apr 30, 2026",
-      "retirement": "Jul 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mathstral-7b-0-1",
-      "name": "Mathstral 7B",
+      "name": "mathstral-7b-0-1",
       "api_ids": [
         "mathstral-7b-0-1"
       ],
-      "deprecation": "-",
-      "retirement": "-"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "ministral-3",
@@ -244,21 +238,21 @@
     },
     {
       "slug": "ministral-3b-24-1",
-      "name": "Ministral 3B",
+      "name": "ministral-3b-24-1",
       "api_ids": [
-        "ministral-3b-2410"
+        "ministral-3b-24-1"
       ],
-      "deprecation": "Dec 2, 2025",
-      "retirement": "Dec 31, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "ministral-8b-24-1",
-      "name": "Ministral 8B",
+      "name": "ministral-8b-24-1",
       "api_ids": [
-        "ministral-8b-2410"
+        "ministral-8b-24-1"
       ],
-      "deprecation": "Dec 2, 2025",
-      "retirement": "Dec 31, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-7b",
@@ -271,30 +265,30 @@
     },
     {
       "slug": "mistral-7b-0-1",
-      "name": "Mistral 7B 0.1",
+      "name": "mistral-7b-0-1",
       "api_ids": [
         "mistral-7b-0-1"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Mar 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-7b-0-2",
-      "name": "Mistral 7B 0.2",
+      "name": "mistral-7b-0-2",
       "api_ids": [
         "mistral-7b-0-2"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Mar 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-7b-0-3",
-      "name": "Mistral 7B 0.3",
+      "name": "mistral-7b-0-3",
       "api_ids": [
-        "open-mistral-7b"
+        "mistral-7b-0-3"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Mar 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-crash-dynamics-0-1",
@@ -316,39 +310,39 @@
     },
     {
       "slug": "mistral-large-1-0-24-02",
-      "name": "Mistral Large 1.0",
+      "name": "mistral-large-1-0-24-02",
       "api_ids": [
-        "mistral-large-2402"
+        "mistral-large-1-0-24-02"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Jun 16, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-large-2-0-24-07",
-      "name": "Mistral Large 2.0",
+      "name": "mistral-large-2-0-24-07",
       "api_ids": [
-        "mistral-large-2407"
+        "mistral-large-2-0-24-07"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Mar 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-large-2-1-24-11",
-      "name": "Mistral Large 2.1",
+      "name": "mistral-large-2-1-24-11",
       "api_ids": [
-        "mistral-large-2411"
+        "mistral-large-2-1-24-11"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-large-3-25-12",
-      "name": "Mistral Large 3",
+      "name": "mistral-large-3-25-12",
       "api_ids": [
-        "mistral-large-2512"
+        "mistral-large-3-25-12"
       ],
-      "deprecation": "Oct 31, 2026",
-      "retirement": "Apr 30, 2027"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-large-4-0",
@@ -361,49 +355,48 @@
     },
     {
       "slug": "mistral-medium-1-0-23-12",
-      "name": "Mistral Medium 1.0",
+      "name": "mistral-medium-1-0-23-12",
       "api_ids": [
-        "mistral-medium-2312"
+        "mistral-medium-1-0-23-12"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Jun 16, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-medium-3-1-25-08",
-      "name": "Mistral Medium 3.1",
+      "name": "mistral-medium-3-1-25-08",
       "api_ids": [
-        "mistral-medium-2508"
+        "mistral-medium-3-1-25-08"
       ],
-      "deprecation": "May 22, 2026",
-      "retirement": "Aug 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-medium-3-25-05",
-      "name": "Mistral Medium 3",
+      "name": "mistral-medium-3-25-05",
       "api_ids": [
-        "mistral-medium-2505"
+        "mistral-medium-3-25-05"
       ],
-      "deprecation": "May 22, 2026",
-      "retirement": "Aug 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-medium-3-5-26-04",
-      "name": "Mistral Medium 3.5",
+      "name": "mistral-medium-3-5-26-04",
       "api_ids": [
-        "mistral-medium-3-5",
-        "mistral-medium-latest"
+        "mistral-medium-3-5-26-04"
       ],
-      "deprecation": "Oct 31, 2026",
-      "retirement": "Apr 30, 2027"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-moderation-24-11",
-      "name": "Mistral Moderation",
+      "name": "mistral-moderation-24-11",
       "api_ids": [
-        "mistral-moderation-2411"
+        "mistral-moderation-24-11"
       ],
-      "deprecation": "Mar 31, 2026",
-      "retirement": "Jun 30, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-moderation-26-03",
@@ -425,77 +418,75 @@
     },
     {
       "slug": "mistral-nemo-12b-24-07",
-      "name": "Mistral NeMo",
+      "name": "mistral-nemo-12b-24-07",
       "api_ids": [
-        "open-mistral-nemo-2407",
-        "open-mistral-nemo"
+        "mistral-nemo-12b-24-07"
       ],
-      "deprecation": "May 22, 2026",
-      "retirement": "Jul 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-next",
-      "name": "Mistral Next",
+      "name": "mistral-next",
       "api_ids": [
         "mistral-next"
       ],
-      "deprecation": "-",
-      "retirement": "-"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-saba-25-02",
-      "name": "Mistral Saba",
+      "name": "mistral-saba-25-02",
       "api_ids": [
-        "mistral-saba-2502",
-        "mistral-saba-latest"
+        "mistral-saba-25-02"
       ],
-      "deprecation": "Jun 10, 2025",
-      "retirement": "Sep 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-small-1-0-24-02",
-      "name": "Mistral Small 1.0",
+      "name": "mistral-small-1-0-24-02",
       "api_ids": [
-        "mistral-small-2402"
+        "mistral-small-1-0-24-02"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Jun 16, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-small-2-0-24-09",
-      "name": "Mistral Small 2.0",
+      "name": "mistral-small-2-0-24-09",
       "api_ids": [
-        "mistral-small-2409"
+        "mistral-small-2-0-24-09"
       ],
-      "deprecation": "Nov 6, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-small-3-0-25-01",
-      "name": "Mistral Small 3.0",
+      "name": "mistral-small-3-0-25-01",
       "api_ids": [
-        "mistral-small-2501"
+        "mistral-small-3-0-25-01"
       ],
-      "deprecation": "Nov 6, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-small-3-1-25-03",
-      "name": "Mistral Small 3.1",
+      "name": "mistral-small-3-1-25-03",
       "api_ids": [
-        "mistral-small-2503"
+        "mistral-small-3-1-25-03"
       ],
-      "deprecation": "Nov 6, 2025",
-      "retirement": "Nov 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-small-3-2-25-06",
-      "name": "Mistral Small 3.2",
+      "name": "mistral-small-3-2-25-06",
       "api_ids": [
-        "mistral-small-2506"
+        "mistral-small-3-2-25-06"
       ],
-      "deprecation": "Apr 30, 2026",
-      "retirement": "Jul 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mistral-small-4-0-26-03",
@@ -508,48 +499,48 @@
     },
     {
       "slug": "mistral-small-creative-25-12",
-      "name": "Mistral Small Creative",
+      "name": "mistral-small-creative-25-12",
       "api_ids": [
-        "labs-mistral-small-creative"
+        "mistral-small-creative-25-12"
       ],
-      "deprecation": "Mar 31, 2026",
-      "retirement": "Apr 30, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mixtral-8x22b-0-1-0-3",
-      "name": "Mixtral 8x22B",
+      "name": "mixtral-8x22b-0-1-0-3",
       "api_ids": [
-        "open-mixtral-8x22b"
+        "mixtral-8x22b-0-1-0-3"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Mar 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "mixtral-8x7b-0-1",
-      "name": "Mixtral 8x7B",
+      "name": "mixtral-8x7b-0-1",
       "api_ids": [
-        "open-mixtral-8x7b"
+        "mixtral-8x7b-0-1"
       ],
-      "deprecation": "Nov 30, 2024",
-      "retirement": "Mar 30, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "ocr-2-25-05",
-      "name": "OCR 2",
+      "name": "ocr-2-25-05",
       "api_ids": [
-        "mistral-ocr-2505"
+        "ocr-2-25-05"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "ocr-25-03",
-      "name": "OCR",
+      "name": "ocr-25-03",
       "api_ids": [
-        "mistral-ocr-2503"
+        "ocr-25-03"
       ],
-      "deprecation": "Dec 2, 2025",
-      "retirement": "Dec 31, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "ocr-3-25-12",
@@ -562,12 +553,12 @@
     },
     {
       "slug": "ocr-4-0",
-      "name": "OCR 4.0",
+      "name": "ocr-4-0",
       "api_ids": [
-        "mistral-ocr-4-0"
+        "ocr-4-0"
       ],
-      "deprecation": "Sep 29, 2026",
-      "retirement": "Sep 30, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "ocr-4-1",
@@ -580,26 +571,25 @@
     },
     {
       "slug": "pixtral-12b-24-09",
-      "name": "Pixtral 12B",
+      "name": "pixtral-12b-24-09",
       "api_ids": [
-        "pixtral-12b-2409"
+        "pixtral-12b-24-09"
       ],
-      "deprecation": "Dec 2, 2025",
-      "retirement": "Dec 31, 2025"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "pixtral-large-24-11",
-      "name": "Pixtral Large",
+      "name": "pixtral-large-24-11",
       "api_ids": [
-        "pixtral-large-2411",
-        "pixtral-large-latest"
+        "pixtral-large-24-11"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "shieldstral-1-0",
-      "name": "Shieldstral",
+      "name": "shieldstral-1-0",
       "api_ids": [
         "shieldstral-1-0"
       ],
@@ -653,35 +643,34 @@
     },
     {
       "slug": "voxtral-mini-25-07",
-      "name": "Voxtral Mini",
+      "name": "voxtral-mini-25-07",
       "api_ids": [
         "voxtral-mini-25-07"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "voxtral-mini-transcribe-25-07",
-      "name": "Voxtral Mini Transcribe",
+      "name": "voxtral-mini-transcribe-25-07",
       "api_ids": [
-        "voxtral-mini-2507"
+        "voxtral-mini-transcribe-25-07"
       ],
-      "deprecation": "Feb 27, 2026",
-      "retirement": "May 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "voxtral-mini-transcribe-26-02",
-      "name": "Voxtral Mini Transcribe 2",
+      "name": "voxtral-mini-transcribe-26-02",
       "api_ids": [
-        "voxtral-mini-2602",
-        "voxtral-mini-latest"
+        "voxtral-mini-transcribe-26-02"
       ],
-      "deprecation": "Oct 31, 2026",
-      "retirement": "Apr 30, 2027"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "voxtral-mini-transcribe-3-0",
-      "name": "Voxtral Mini Transcribe 3",
+      "name": "voxtral-mini-transcribe-3-0",
       "api_ids": [
         "voxtral-mini-transcribe-3-0"
       ],
@@ -690,17 +679,16 @@
     },
     {
       "slug": "voxtral-mini-transcribe-realtime-26-02",
-      "name": "Voxtral Mini Transcribe Realtime",
+      "name": "voxtral-mini-transcribe-realtime-26-02",
       "api_ids": [
-        "voxtral-mini-transcribe-realtime-2602",
-        "voxtral-mini-realtime-latest"
+        "voxtral-mini-transcribe-realtime-26-02"
       ],
-      "deprecation": "Oct 31, 2026",
-      "retirement": "Apr 30, 2027"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "voxtral-mini-transcribe-realtime-3-0",
-      "name": "Voxtral Mini Transcribe Realtime 3",
+      "name": "voxtral-mini-transcribe-realtime-3-0",
       "api_ids": [
         "voxtral-mini-transcribe-realtime-3-0"
       ],
@@ -709,7 +697,7 @@
     },
     {
       "slug": "voxtral-mini-tts-3-0",
-      "name": "Voxtral Mini TTS 3",
+      "name": "voxtral-mini-tts-3-0",
       "api_ids": [
         "voxtral-mini-tts-3-0"
       ],
@@ -727,7 +715,7 @@
     },
     {
       "slug": "voxtral-small-transcribe-3-0",
-      "name": "Voxtral Small Transcribe 3",
+      "name": "voxtral-small-transcribe-3-0",
       "api_ids": [
         "voxtral-small-transcribe-3-0"
       ],
@@ -736,22 +724,21 @@
     },
     {
       "slug": "voxtral-tts-26-03",
-      "name": "Voxtral TTS",
+      "name": "voxtral-tts-26-03",
       "api_ids": [
-        "voxtral-mini-tts-2603"
+        "voxtral-tts-26-03"
       ],
-      "deprecation": "Oct 31, 2026",
-      "retirement": "Apr 30, 2027"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "zai-glm-5-2",
-      "name": "GLM 5.2",
+      "name": "zai-glm-5-2",
       "api_ids": [
-        "zai-glm-5-2",
-        "glm-5-2"
+        "zai-glm-5-2"
       ],
-      "deprecation": "Sep 29, 2026",
-      "retirement": "Oct 31, 2026"
+      "deprecation": "",
+      "retirement": ""
     },
     {
       "slug": "zai-glm-5-3",
