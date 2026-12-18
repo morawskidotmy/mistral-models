@@ -1,6 +1,6 @@
 {
   "source": "https://docs.mistral.ai/models",
-  "updated_at": "2026-12-17T13:00:01+00:00",
+  "updated_at": "2026-12-18T12:42:32+00:00",
   "models": [
     {
       "slug": "codestral-24-05",
@@ -250,6 +250,24 @@
       "name": "ministral-8b-24-1",
       "api_ids": [
         "ministral-8b-24-1"
+      ],
+      "deprecation": "",
+      "retirement": ""
+    },
+    {
+      "slug": "mistral-5-flash",
+      "name": "mistral-5-flash",
+      "api_ids": [
+        "mistral-5-flash"
+      ],
+      "deprecation": "",
+      "retirement": ""
+    },
+    {
+      "slug": "mistral-5-nano",
+      "name": "mistral-5-nano",
+      "api_ids": [
+        "mistral-5-nano"
       ],
       "deprecation": "",
       "retirement": ""
