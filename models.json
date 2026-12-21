@@ -1,6 +1,6 @@
 {
   "source": "https://docs.mistral.ai/models",
-  "updated_at": "2026-12-20T12:12:21+00:00",
+  "updated_at": "2026-12-21T15:15:20+00:00",
   "models": [
     {
       "slug": "codestral-24-05",
@@ -696,6 +696,15 @@
       "retirement": ""
     },
     {
+      "slug": "voxtral-mini-transcribe-3-1",
+      "name": "voxtral-mini-transcribe-3-1",
+      "api_ids": [
+        "voxtral-mini-transcribe-3-1"
+      ],
+      "deprecation": "",
+      "retirement": ""
+    },
+    {
       "slug": "voxtral-mini-transcribe-realtime-26-02",
       "name": "voxtral-mini-transcribe-realtime-26-02",
       "api_ids": [
@@ -714,10 +723,28 @@
       "retirement": ""
     },
     {
+      "slug": "voxtral-mini-transcribe-realtime-3-1",
+      "name": "voxtral-mini-transcribe-realtime-3-1",
+      "api_ids": [
+        "voxtral-mini-transcribe-realtime-3-1"
+      ],
+      "deprecation": "",
+      "retirement": ""
+    },
+    {
       "slug": "voxtral-mini-tts-3-0",
       "name": "voxtral-mini-tts-3-0",
       "api_ids": [
         "voxtral-mini-tts-3-0"
+      ],
+      "deprecation": "",
+      "retirement": ""
+    },
+    {
+      "slug": "voxtral-mini-tts-3-1",
+      "name": "voxtral-mini-tts-3-1",
+      "api_ids": [
+        "voxtral-mini-tts-3-1"
       ],
       "deprecation": "",
       "retirement": ""
@@ -736,6 +763,15 @@
       "name": "voxtral-small-transcribe-3-0",
       "api_ids": [
         "voxtral-small-transcribe-3-0"
+      ],
+      "deprecation": "",
+      "retirement": ""
+    },
+    {
+      "slug": "voxtral-small-transcribe-3-1",
+      "name": "voxtral-small-transcribe-3-1",
+      "api_ids": [
+        "voxtral-small-transcribe-3-1"
       ],
       "deprecation": "",
       "retirement": ""
